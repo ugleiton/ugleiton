@@ -28,10 +28,8 @@
 
 ## 🚀 Projetos em destaque
 
+[![melodia](https://github-readme-stats.vercel.app/api/pin/?username=ugleiton&repo=melodia&hide_border=true)](https://github.com/ugleiton/melodia)
 [![squad-assistant](https://github-readme-stats.vercel.app/api/pin/?username=ugleiton&repo=squad-assistant&hide_border=true)](https://github.com/ugleiton/squad-assistant)
-[![engpro-advpl-tlpp-skills](https://github-readme-stats.vercel.app/api/pin/?username=ugleiton&repo=engpro-advpl-tlpp-skills&hide_border=true)](https://github.com/ugleiton/engpro-advpl-tlpp-skills)
-[![MantisAzureOauth](https://github-readme-stats.vercel.app/api/pin/?username=ugleiton&repo=MantisAzureOauth&hide_border=true)](https://github.com/ugleiton/MantisAzureOauth)
-[![totvs_userlg](https://github-readme-stats.vercel.app/api/pin/?username=ugleiton&repo=totvs_userlg&hide_border=true)](https://github.com/ugleiton/totvs_userlg)
 
 ---
 
@@ -81,15 +79,6 @@
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![WSL](https://img.shields.io/badge/WSL-0078D6?style=flat-square&logo=linux&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
-
----
-
-## 📈 Estatísticas
-
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=ugleiton&show_icons=true&hide_border=true&count_private=true&locale=pt-br)
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=ugleiton&layout=compact&hide_border=true&locale=pt-br)
-
-![Sequência de contribuições](https://streak-stats.demolab.com/?user=ugleiton&hide_border=true&locale=pt_BR)
 
 ---
 
