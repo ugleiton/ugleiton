@@ -1,70 +1,96 @@
-![](https://komarev.com/ghpvc/?username=ugleiton&color=006bed)
-[![GitHub Ugleiton]( https://img.shields.io/github/followers/ugleiton?label=follow&style=social)](https://github.com/ugleiton)
+# Olá, eu sou o Ugleiton 👋
 
-### Olá eu sou o Ugleiton 👋
+**Desenvolvedor de software** · Python · TOTVS Protheus (ADVPL/TLPP) · Dados · DevOps · IA aplicada
 
-- 🔭 Atualmente estou explorando novas tecnologias e desenvolvendo soluções de software.
-- 🌱 Estou estudando Odoo, TypeScript e ElasticSearch
-- 💬 Pergunte-me sobre qualquer coisa
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ugleiton)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ugleiton@gmail.com)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ugleiton)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/ugleiton)
+[![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/ugleiton)
 
-<img align="right" alt="GIF" src="https://github.com/ugleiton/ugleiton/blob/master/coding.gif?raw=true" width="408" height="318" />
-  
+![Visitas](https://komarev.com/ghpvc/?username=ugleiton&color=0A66C2&style=flat-square&label=visitas)
+[![Seguidores](https://img.shields.io/github/followers/ugleiton?label=seguidores&style=flat-square&color=0A66C2)](https://github.com/ugleiton?tab=followers)
 
-**Onde me encontrar**
+---
 
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/ugleiton//)](https://www.linkedin.com/in/ugleiton)
-[![Gmail Badge](https://img.shields.io/badge/-Gmail-red?style=flat&logo=Gmail&logoColor=white&link=mailto:ugleiton@gmail.com)](mailto:ugleiton@gmail.com)
-[![Twitter Badge](https://img.shields.io/badge/-Twitter-00acee?style=flat&logo=Twitter&logoColor=white&link=https://twitter.com/ugleiton)](https://twitter.com/ugleiton)
-[![Telegram Badge](https://img.shields.io/badge/-Telegram-0088cc?style=flat-flat&logo=Telegram&logoColor=white)](https://t.me/ugleiton)
-[![Gitlab Badge](https://img.shields.io/badge/-GitLab-330F63?style=flat&logo=Gitlab&logoColor=white&link=https://gitlab.com/ugleiton)](https://gitlab.com/ugleiton)
+## 🧑‍💻 Sobre mim
 
+- 🔭 Desenvolvo soluções de software, integrações e automações para o dia a dia das empresas
+- 🤖 Hoje estou explorando **IA aplicada ao desenvolvimento**: assistentes e skills para agentes de código
+- 🏢 Experiência com o ecossistema **TOTVS Protheus** (ADVPL/TLPP), ERPs e integrações corporativas
+- 📊 Gosto de dados: pipelines, análise com Python e bancos relacionais/NoSQL
+- 🐳 Infra com Docker e Linux, e autenticação corporativa (OAuth / Azure AD)
+- 💬 Pode me perguntar sobre Python, Protheus, Docker ou integrações
 
-<!--[![Instagram Badge](https://img.shields.io/badge/-Instagram-C13584?style=flat&labelColor=C13584&logo=instagram&logoColor=white&link=https://www.instagram.com/ugleiton/)](https://www.instagram.com/ugleiton/)-->
+![Programando](https://github.com/ugleiton/ugleiton/blob/master/coding.gif?raw=true)
 
-:rocket: **Skills**
+---
 
-  ![Python](https://img.shields.io/badge/-Python-333333?style=flat&logo=Python&logoColor=3776AB)
-  ![Jupyter](https://img.shields.io/badge/-Jupyter-black?style=flat-square&logo=Jupyter)
-  ![Pandas](https://img.shields.io/badge/-Pandas-black?style=flat-square&logo=Pandas)
-  ![Numpy](https://img.shields.io/badge/-Numpy-black?style=flat-square&logo=Numpy)
-  ![Pyspark](https://img.shields.io/badge/-Pyspark-black?style=flat-square&logo=Apache-Spark)
-  ![Scikit Learn](https://img.shields.io/badge/-Scikit%20Learn-black?style=flat-square&logo=scikit-learn)
-  ![C++](https://img.shields.io/badge/-C++-333333?style=flat&logo=C%2B%2B&logoColor=00599C)
-  ![Java](https://img.shields.io/badge/-Java-333333?style=flat&logo=Java&logoColor=007396)
-  ![MongoDB](https://img.shields.io/badge/-MongoDB-black?style=flat-square&logo=Mongodb)
-  ![MySQL](https://img.shields.io/badge/-MySQL-333333?style=flat&logo=mysql)
-  ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-black?style=flat-square&logo=PostgreSQL)
-  ![Oracle](https://img.shields.io/badge/-Oracle-black?style=flat-square&logo=Oracle)   
-<!----
-  ![HTML5](https://img.shields.io/badge/-HTML5-333333?style=flat&logo=HTML5)
-  ![CSS](https://img.shields.io/badge/-CSS-333333?style=flat&logo=CSS3&logoColor=1572B6)
-  ![Flutter](https://img.shields.io/badge/-Flutter-333333?style=flat&logo=Flutter)
-  ![React](https://img.shields.io/badge/-React-333333?style=flat&logo=react)
-  ![React Native](https://img.shields.io/badge/-React%20Native-333333?style=flat&logo=react)
-  ![Jest](https://img.shields.io/badge/-Jest-333333?style=flat&logo=jest)
+## 🚀 Projetos em destaque
 
-**Utilidades**
+[![squad-assistant](https://github-readme-stats.vercel.app/api/pin/?username=ugleiton&repo=squad-assistant&hide_border=true)](https://github.com/ugleiton/squad-assistant)
+[![engpro-advpl-tlpp-skills](https://github-readme-stats.vercel.app/api/pin/?username=ugleiton&repo=engpro-advpl-tlpp-skills&hide_border=true)](https://github.com/ugleiton/engpro-advpl-tlpp-skills)
+[![MantisAzureOauth](https://github-readme-stats.vercel.app/api/pin/?username=ugleiton&repo=MantisAzureOauth&hide_border=true)](https://github.com/ugleiton/MantisAzureOauth)
+[![totvs_userlg](https://github-readme-stats.vercel.app/api/pin/?username=ugleiton&repo=totvs_userlg&hide_border=true)](https://github.com/ugleiton/totvs_userlg)
 
-  ![Insomnia](https://img.shields.io/badge/-Insomnia-333333?style=flat&logo=insomnia)
-  ![Postman](https://img.shields.io/badge/-Postman-333333?style=flat&logo=postman)
---->
+---
 
-**DevOps**
+## 🛠️ Tecnologias
 
-  ![Linux](https://img.shields.io/badge/-Linux-black?style=flat-square&logo=Linux)
-  ![Git](https://img.shields.io/badge/-Git-333333?style=flat&logo=git)
-  ![GitLab](https://img.shields.io/badge/-GitLab-333333?style=flat&logo=gitlab)
-  ![GitHub](https://img.shields.io/badge/-GitHub-333333?style=flat&logo=github)
-  ![Docker](https://img.shields.io/badge/-Docker-333333?style=flat&logo=docker)
-  <!----![Travis](https://img.shields.io/badge/-Travis-333333?style=flat&logo=travis) --->
+**Linguagens**
 
-**Ferramentas de Desenvolvimento**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![ADVPL / TLPP](https://img.shields.io/badge/ADVPL%20%2F%20TLPP-1F3A5F?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
-  ![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-333333?style=flat&logo=visual-studio-code&logoColor=007ACC)
-  ![WSL](https://img.shields.io/badge/-WSL-333333?style=flat&logo=wsl&logoColor=2C2255)
-  <!----![Trello](https://img.shields.io/badge/-Trello-333333?style=flat&logo=trello&logoColor=007ACC)
-  ![Figma](https://img.shields.io/badge/-Figma-333333?style=flat&logo=figma&logoColor=007ACC)
-  ![Adobe XD](https://img.shields.io/badge/-Adobe%20XD-333333?style=flat&logo=adobe-xd&logoColor=007ACC)
---->
+**Back-end e frameworks**
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ugleiton&layout=compact)](https://github.com/ugleiton/github-readme-stats)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Odoo](https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white)
+
+**Dados**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+
+**DevOps e cloud**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Oracle Cloud](https://img.shields.io/badge/Oracle%20Cloud-F80000?style=flat-square&logo=oracle&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+
+**Ferramentas**
+
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![WSL](https://img.shields.io/badge/WSL-0078D6?style=flat-square&logo=linux&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+
+---
+
+## 📈 Estatísticas
+
+![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=ugleiton&show_icons=true&hide_border=true&count_private=true&locale=pt-br)
+![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=ugleiton&layout=compact&hide_border=true&locale=pt-br)
+
+![Sequência de contribuições](https://streak-stats.demolab.com/?user=ugleiton&hide_border=true&locale=pt_BR)
+
+---
+
+*Obrigado pela visita! Se algum projeto te ajudou, deixa uma ⭐*
